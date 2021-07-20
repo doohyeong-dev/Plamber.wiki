@@ -9,3 +9,4 @@
 - Share
 - Link to map
 - Best restaurant
+- Review from naver, kakao
